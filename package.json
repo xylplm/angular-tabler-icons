@@ -1,6 +1,6 @@
 {
   "name": "workspace",
-  "version": "3.44.2",
+  "version": "3.61.0",
   "scripts": {
     "ng": "ng",
     "dev": "ng serve --port=4291",
