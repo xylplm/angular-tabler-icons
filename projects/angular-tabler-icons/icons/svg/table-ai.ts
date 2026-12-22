@@ -1,0 +1,1 @@
+export const IconTableAi = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" >  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M10 21h-5c-1.105 0 -2 -.895 -2 -2v-14c0 -1.105 .895 -2 2 -2h14c1.105 0 2 .895 2 2v6" />  <path d="M3 10h18" />  <path d="M10 3v14" />  <path d="M14 21v-4a2 2 0 1 1 4 0v4" />  <path d="M14 19h4" />  <path d="M21 15v6" /></svg>`

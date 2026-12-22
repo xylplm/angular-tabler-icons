@@ -1,0 +1,1 @@
+export const IconTrayEmpty = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" >  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M3 13l2.6 -5.4a1 1 0 0 1 .9 -.6h11a1 1 0 0 1 .9 .6l2.6 5.4v5a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-5" />  <path d="M3 13h4l2 2h6l2 -2h4" /></svg>`

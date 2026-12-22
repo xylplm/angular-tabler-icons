@@ -1,0 +1,1 @@
+export const IconBrandGrok = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" >  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M3 21c2 -1.8 3.69 -4.2 2.94 -5.5a7 7 0 0 1 7.87 -10.26" />  <path d="M21 3c-2 1.8 -3.69 4.2 -2.94 5.5a7 7 0 0 1 -7.87 10.26" />  <path d="M9.7 14.3l11.3 -11.3" /></svg>`

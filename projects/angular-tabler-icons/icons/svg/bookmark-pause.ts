@@ -1,0 +1,1 @@
+export const IconBookmarkPause = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" >  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M13 17.667l-1 -.667l-6 4v-14c0 -2.209 1.791 -4 4 -4h4c2.209 0 4 1.791 4 4v6.126" />  <path d="M17 17v5" />  <path d="M21 17v5" /></svg>`

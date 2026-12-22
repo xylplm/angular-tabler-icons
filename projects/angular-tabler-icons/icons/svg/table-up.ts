@@ -1,0 +1,1 @@
+export const IconTableUp = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" >  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M12.535 21h-7.535c-1.105 0 -2 -.895 -2 -2v-14c0 -1.105 .895 -2 2 -2h14c1.105 0 2 .895 2 2v7.536" />  <path d="M3 10h18" />  <path d="M10 3v18" />  <path d="M19 22v-6" />  <path d="M22 19l-3 -3l-3 3" /></svg>`

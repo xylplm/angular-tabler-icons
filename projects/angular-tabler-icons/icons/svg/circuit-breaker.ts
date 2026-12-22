@@ -1,0 +1,1 @@
+export const IconCircuitBreaker = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" >  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M2 12h5l8 -6" />  <path d="M17 12h5" />  <path d="M15 10l4 4" />  <path d="M19 10l-4 4" /></svg>`

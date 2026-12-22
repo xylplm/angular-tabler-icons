@@ -1,0 +1,1 @@
+export const IconWaveform = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" >  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M4 10.5v3" />  <path d="M8 7v10" />  <path d="M12 8v8" />  <path d="M16 4v16" />  <path d="M20 10v4" /></svg>`

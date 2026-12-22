@@ -1,0 +1,1 @@
+export const IconUsersX = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" >  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M5 7a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />  <path d="M3 21v-2c0 -2.209 1.791 -4 4 -4h4c.824 0 1.589 .249 2.225 .676" />  <path d="M16 3.13a4 4 0 0 1 0 7.75" />  <path d="M22 22l-5 -5" />  <path d="M17 22l5 -5" /></svg>`

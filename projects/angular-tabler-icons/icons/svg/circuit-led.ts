@@ -1,0 +1,1 @@
+export const IconCircuitLed = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" >  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M2 16h6" />  <path d="M16 16h6" />  <path d="M8 11l8 5l-8 5l0 -10" />  <path d="M16 11v10" />  <path d="M9 7l4 -4" />  <path d="M10 3h3v3" />  <path d="M16 7l4 -4" />  <path d="M17 3h3v3" /></svg>`

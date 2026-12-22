@@ -1,0 +1,1 @@
+export const IconCircuitWireCrossing = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" >  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M12 2v20" />  <path d="M2 12h6a4 4 0 0 1 8 0h6" /></svg>`

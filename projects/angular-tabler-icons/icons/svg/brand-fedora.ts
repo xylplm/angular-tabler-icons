@@ -1,0 +1,1 @@
+export const IconBrandFedora = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" >  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M12 21h-7a2 2 0 0 1 -2 -2v-7a9 9 0 1 1 9 9" />  <path d="M15.268 7.732a2.5 2.5 0 0 0 -4.268 1.768v5a2.5 2.5 0 1 1 -2.5 -2.5h5.5" /></svg>`

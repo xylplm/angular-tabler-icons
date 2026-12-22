@@ -1,0 +1,1 @@
+export const IconFaucet = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" >  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M4 9h11a5 5 0 0 1 5 5v2h-4v-2a1 1 0 0 0 -1 -1h-11" />  <path d="M4 7v8" />  <path d="M10 9v-4" />  <path d="M7 5h6" />  <path d="M18 20v.01" /></svg>`

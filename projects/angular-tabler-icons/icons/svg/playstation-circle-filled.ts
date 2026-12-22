@@ -1,0 +1,1 @@
+export const IconPlaystationCircleFilled = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor">  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M12 22a10 10 0 1 1 0 -20a10 10 0 1 1 0 20m-5.5 -10a5.5 5.5 0 1 0 11 0a5.5 5.5 0 1 0 -11 0" /></svg>`

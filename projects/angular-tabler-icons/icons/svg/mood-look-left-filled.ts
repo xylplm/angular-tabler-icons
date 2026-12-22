@@ -1,0 +1,1 @@
+export const IconMoodLookLeftFilled = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor">  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M12 22a10.005 10.005 0 0 1 -9.168 -6h5.168a1 1 0 0 0 0 -2h-5.8a10.053 10.053 0 0 1 -.2 -2a10 10 0 1 1 10 10zm-3 -14a1 1 0 1 0 0 2a1 1 0 1 0 0 -2" /></svg>`

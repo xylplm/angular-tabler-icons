@@ -1,0 +1,1 @@
+export const IconBookmarkCancel = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" >  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M12.244 17.162l-.244 -.162l-6 4v-14c0 -2.209 1.791 -4 4 -4h4c2.209 0 4 1.791 4 4v5.071" />  <path d="M16 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />  <path d="M17 21l4 -4" /></svg>`

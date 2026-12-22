@@ -1,0 +1,1 @@
+export const IconArrowMoveDownX = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" >  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M12 3v10" />  <path d="M15 10l-3 3l-3 -3" />  <path d="M10 17l4 4" />  <path d="M14 17l-4 4" /></svg>`

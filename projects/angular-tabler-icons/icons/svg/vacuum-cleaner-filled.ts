@@ -1,0 +1,1 @@
+export const IconVacuumCleanerFilled = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor">  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M22 12a10 10 0 1 1 -20 0a10 10 0 1 1 20 0m-7 -3a3 3 0 1 0 -6 0a3 3 0 1 0 6 0m-4 7a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" /></svg>`
