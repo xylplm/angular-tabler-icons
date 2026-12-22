@@ -1,0 +1,1 @@
+export const IconCircuitTriac = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" >  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M2 10h6" />  <path d="M16 10h6" />  <path d="M8 3v14" />  <path d="M16 3v14l3 3v2" />  <path d="M8 3l8 3.5l-8 3.5" />  <path d="M16 10l-8 3.5l8 3.5" /></svg>`

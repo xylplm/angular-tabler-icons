@@ -1,0 +1,1 @@
+export const IconMoonLastQuarter = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" >  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M13.76 3.17a9 9 0 1 0 0 17.66" />  <path d="M12 3v18" />  <path d="M17 4.52a9 9 0 0 1 2.48 2.48" />  <path d="M20.83 10.24a9 9 0 0 1 0 3.52" />  <path d="M19.48 17a9 9 0 0 1 -2.48 2.48" /></svg>`

@@ -1,0 +1,1 @@
+export const IconSkewYFilled = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor">  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M4.327 20a2 2 0 0 1 -1.924 -2.55l3.429 -12a2 2 0 0 1 1.922 -1.45h8.492a2 2 0 0 1 1.922 1.45l3.429 12a2 2 0 0 1 -1.924 2.55h-15.346z" /></svg>`

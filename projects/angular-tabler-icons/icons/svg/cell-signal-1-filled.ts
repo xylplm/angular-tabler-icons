@@ -1,0 +1,1 @@
+export const IconCellSignal1Filled = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor">  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M20 21h-15.267a1.731 1.731 0 0 1 -1.225 -2.958l14.534 -14.534a1.731 1.731 0 0 1 2.958 1.225v15.267a1 1 0 0 1 -1 1z" /></svg>`

@@ -1,0 +1,1 @@
+export const IconPlaystationTriangleFilled = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor">  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M12 22a10 10 0 1 1 0 -20a10 10 0 1 1 0 20m-4.5 -6h9a1 1 0 0 0 .872 -1.49l-4.5 -8a1 1 0 0 0 -1.744 0l-4.5 8a1 1 0 0 0 .872 1.49z" /></svg>`

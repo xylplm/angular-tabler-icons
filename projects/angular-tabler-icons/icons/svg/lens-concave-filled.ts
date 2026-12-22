@@ -1,0 +1,1 @@
+export const IconLensConcaveFilled = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor">  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M7.9 2h9a1.9 1.9 0 0 1 1.52 3.04a11.6 11.6 0 0 0 0 13.92a1.9 1.9 0 0 1 -1.52 3.04h-9a1.9 1.9 0 0 1 -1.52 -3.04a11.6 11.6 0 0 0 0 -13.92a1.9 1.9 0 0 1 1.52 -3.04z" /></svg>`

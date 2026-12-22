@@ -1,0 +1,1 @@
+export const IconFolderRootFilled = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor">  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M5 3h4a1 1 0 0 1 .707 .293l2.707 2.707h6.586a3 3 0 0 1 3 3v8a3 3 0 0 1 -3 3h-6v-4.171a3 3 0 1 0 -2 0v4.171h-6a3 3 0 0 1 -3 -3v-11a3 3 0 0 1 3 -3z" /></svg>`

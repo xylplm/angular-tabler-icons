@@ -1,0 +1,1 @@
+export const IconMusicAi = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" >  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M3 17a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" />  <path d="M9 17v-13h10v7.535" />  <path d="M9 8h10" />  <path d="M14 21v-4a2 2 0 1 1 4 0v4" />  <path d="M14 19h4" />  <path d="M21 15v6" /></svg>`

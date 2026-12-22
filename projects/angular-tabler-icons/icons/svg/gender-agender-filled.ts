@@ -1,0 +1,1 @@
+export const IconGenderAgenderFilled = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor">  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M18.929 13a6.995 6.995 0 0 1 -13.858 0h13.858zm-13.858 -2a6.995 6.995 0 0 1 13.858 0h-13.858z" /></svg>`

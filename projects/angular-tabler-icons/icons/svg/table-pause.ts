@@ -1,0 +1,1 @@
+export const IconTablePause = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" >  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M13 21h-8c-1.105 0 -2 -.895 -2 -2v-14c0 -1.105 .895 -2 2 -2h14c1.105 0 2 .895 2 2v8" />  <path d="M3 10h18" />  <path d="M10 3v18" />  <path d="M17 17v5" />  <path d="M21 17v5" /></svg>`

@@ -1,0 +1,1 @@
+export const IconMoonWaxingGibbous = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" >  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M12 3a9 9 0 0 1 0 18a3 9 0 0 1 0 -18" />  <path d="M7 19.48a9 9 0 0 1 -2.48 -2.48" />  <path d="M3.17 13.76a9 9 0 0 1 0 -3.52" />  <path d="M4.52 7a9 9 0 0 1 2.48 -2.48" /></svg>`

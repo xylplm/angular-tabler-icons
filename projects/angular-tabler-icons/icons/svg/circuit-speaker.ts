@@ -1,0 +1,1 @@
+export const IconCircuitSpeaker = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" >  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M14 8h-3a1 1 0 0 0 -1 1v6a1 1 0 0 0 1 1h3" />  <path d="M14 16v-8l6 -5v18l-6 -5" />  <path d="M3 10h7" />  <path d="M3 14h7" /></svg>`

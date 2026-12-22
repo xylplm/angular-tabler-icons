@@ -1,0 +1,1 @@
+export const IconCircuitOpamp = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" >  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M6 4l13 8l-13 8l0 -16" />  <path d="M2 8h4" />  <path d="M2 16h4" />  <path d="M19 12h3" /></svg>`

@@ -1,0 +1,1 @@
+export const IconTrafficLightsFilled = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor">  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M6 7a6 6 0 0 1 12 0v10a6 6 0 0 1 -12 0v-10zm4 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0m0 5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0m0 5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" /></svg>`

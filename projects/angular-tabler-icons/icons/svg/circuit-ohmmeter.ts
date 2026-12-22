@@ -1,0 +1,1 @@
+export const IconCircuitOhmmeter = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" >  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M5 12a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />  <path d="M5 12h-3" />  <path d="M19 12h3" />  <path d="M9.5 15h1.5v-1.2a2.8 2.8 0 1 1 2 0v1.2h1.5" /></svg>`

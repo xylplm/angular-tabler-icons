@@ -1,0 +1,1 @@
+export const IconCircuitCrystal = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" >  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M2 12h4" />  <path d="M18 12h4" />  <path d="M6 7v10" />  <path d="M18 7v10" />  <path d="M10 7a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1l0 -10" /></svg>`

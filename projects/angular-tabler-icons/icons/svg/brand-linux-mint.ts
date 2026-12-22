@@ -1,0 +1,1 @@
+export const IconBrandLinuxMint = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" >  <path stroke="none" d="M0 0h24v24H0z" fill="none" />  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />  <path d="M7 9v4.5a2.5 2.5 0 0 0 2.5 2.5h4a2.5 2.5 0 0 0 2.5 -2.5v-3a1.5 1.5 0 0 0 -3 0v2.5" />  <path d="M10 13v-2.5a1.5 1.5 0 0 1 3 0" /></svg>`
